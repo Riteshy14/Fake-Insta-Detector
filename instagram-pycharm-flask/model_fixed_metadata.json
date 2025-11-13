@@ -1,0 +1,14 @@
+{
+  "sklearn_version": "1.2.2",
+  "features": [
+    "profilepic",
+    "fullnamewords",
+    "descriptionlength",
+    "externalURL",
+    "private",
+    "posts",
+    "followers",
+    "follows"
+  ],
+  "accuracy_test": 0.9051724137931034
+}
